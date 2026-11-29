@@ -129,7 +129,6 @@ Outside the terminal: publications, awards, and judging industry work keep me co
 - 📖 Working through *Fundamentals of Data Engineering* (Reis & Housley) and *Designing Data-Intensive Applications* (Kleppmann)
 - 🛠 Building out a production lakehouse portfolio with Delta Lake and dbt
 - 📊 Deepening expertise in Apache Iceberg and streaming architectures
-- 🎯 Targeting Senior Data Engineering roles at high-growth, equity-granting tech companies
 
 ---
 
